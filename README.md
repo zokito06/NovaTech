@@ -42,3 +42,6 @@ Ambas animaciones están en el bloque `<style>` de `index.html`:
 - CSS3 propio (variables, CSS Grid nativo, animaciones, filtros)
 - Bootstrap Icons
 - JavaScript vanilla (modo oscuro, modal dinámico, validación de formulario)
+
+## Pagina Web
+- https://novatechdaw.netlify.app/
